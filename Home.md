@@ -3,10 +3,8 @@ Welcome to the SkincareTimerApp wiki!
 Pre-set timers for each part of your skin routine
 work on other parts of your skincare routine while you let the other timer run out and maximize your time spent on skincare routine, and lessening your time in the bathroom.
 
-Welcome to the API-PROJECT wiki!
 
-
-# [API documentation](https://github.com/c-rose-g/API-PROJECT/wiki/API-documentation)
+# [API documentation](https://github.com/c-rose-g/SkincareTimerApp/wiki/API-Routes)
 API routes used to set up the database.
 
 
