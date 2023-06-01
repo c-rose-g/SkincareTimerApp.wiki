@@ -8,7 +8,7 @@ work on other parts of your skincare routine while you let the other timer run o
 API routes used to set up the database.
 
 
-# [Database Schema](https://github.com/c-rose-g/API-PROJECT/wiki/Database-Schema)
+# [Database Schema](https://github.com/c-rose-g/SkincareTimerApp/wiki/Database-Schema)
 Schema of the database. 
 
 
