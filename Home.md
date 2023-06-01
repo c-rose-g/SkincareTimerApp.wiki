@@ -12,8 +12,8 @@ API routes used to set up the database.
 Schema of the database. 
 
 
-# [Features List](https://github.com/c-rose-g/API-PROJECT/wiki/Features-List)
-Detailed information about the features on Euphoria.
+# [Features List](https://github.com/c-rose-g/SkincareTimerApp/wiki/Features-List)
+Detailed information about the features on SkincareTimerApp.
 
 # [Redux Store State Shape](https://github.com/c-rose-g/API-PROJECT/wiki/Redux-Store-State-Shape)
 Pseudocode for the state of the Redux store.
