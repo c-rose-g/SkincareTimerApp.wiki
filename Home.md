@@ -18,7 +18,7 @@ Detailed information about the features on SkincareTimerApp.
 # [Redux Store State Shape](https://github.com/c-rose-g/API-PROJECT/wiki/Redux-Store-State-Shape)
 Pseudocode for the state of the Redux store.
 
-# [User Stories](https://github.com/c-rose-g/API-PROJECT/wiki/User-Stories)
+# [User Stories](https://github.com/c-rose-g/SkincareTimerApp/wiki/User-Stories)
 Example use cases for a user.
 
 # [Wireframes](https://github.com/c-rose-g/API-PROJECT/wiki/Wireframes)
